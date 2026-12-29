@@ -9,6 +9,20 @@ Watch each trail in action, followed by a side-by-side comparison. The clip runs
 
 https://github.com/user-attachments/assets/fa6f627a-976e-4fd7-a9ad-25c79cb7ffde
 
+## Flame trails · 火焰拖尾
+
+### Bloodflame · 血焰
+
+![Bloodflame · 血焰](https://github.com/user-attachments/assets/34201334-f8ea-48dd-a4ad-04ffdc81646a)
+
+### Violet Flame · 紫焰
+
+![Violet Flame · 紫焰](https://github.com/user-attachments/assets/2b14d666-ebae-4525-a4e8-eb22fadb956e)
+
+### Black Flame · 黑焰
+
+![Black Flame · 黑焰](https://github.com/user-attachments/assets/aa90370b-9a0f-4370-8eda-78211f9361cd)
+
 ## Install and use
 
 1. Install [Mods Menu by SLEEP](https://www.nexusmods.com/phantombladezero/mods/149) and close the game.
