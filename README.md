@@ -1,8 +1,8 @@
 # Sprint Effects and Speed Control · 疾跑特效与速度调节
 
-Adjust sprint speed from 1× to 5×. Keep the original effects or add a trail of Bloodflame, Violet Flame or Black Flame during Thousand-Mile Stride.
+Set sprint speed from 1× to 5× and choose a flame or frost trail, keep the original effects, or hide the sprint burst. You can also adjust when Thousand-Mile Stride activates and keep sprinting after releasing the sprint key outside combat.
 
-疾跑速度可调至 1～5 倍。可以保留原版特效，也可以在「日行千里」期间拖出血焰、紫焰或黑焰。
+疾跑速度可调至 1～5 倍，特效可选火焰或寒冰拖尾，也可以保留原版特效或隐藏疾跑爆发。还能调整「日行千里」的触发时间，或在非战斗时松开疾跑键继续疾跑。
 
 [**Download · 下载主文件**](https://www.nexusmods.com/phantombladezero/mods/2223?tab=files)　·　[Nexus Mods](https://www.nexusmods.com/phantombladezero/mods/2223)　·　Phantom Blade Zero · 影之刃零
 
@@ -11,6 +11,10 @@ Adjust sprint speed from 1× to 5×. Keep the original effects or add a trail of
 **Three flame trails side by side · 三种火焰同屏对比 · 21 s · 1080p**
 
 https://github.com/user-attachments/assets/fa6f627a-976e-4fd7-a9ad-25c79cb7ffde
+
+**Frost in action · 寒冰实机演示 · 8.8 s · 1080p**
+
+https://github.com/user-attachments/assets/3a6789e4-0223-4901-86e7-04031cb3d48a
 
 ### Bloodflame · 血焰
 
@@ -23,6 +27,10 @@ https://github.com/user-attachments/assets/fa6f627a-976e-4fd7-a9ad-25c79cb7ffde
 ### Black Flame · 黑焰
 
 ![Black Flame · 黑焰](https://github.com/user-attachments/assets/aa90370b-9a0f-4370-8eda-78211f9361cd)
+
+### Frost · 寒冰
+
+![Frost · 寒冰](https://github.com/user-attachments/assets/a4111083-dd02-48a5-a299-3bb0ddeac9e8)
 
 ## Downloads and requirements · 下载入口与前置
 
@@ -66,35 +74,35 @@ Under **Files → Main files**, choose **Mod manager download** for Vortex or **
 
 ### In-game check · 进游戏检查
 
-In Settings on the title screen, look for the last tab with two gears, Mods Menu. Load a save and press **F9**. Open **Sprint Effects and Speed Control**. Check that Enable mod is on. Bloodflame and 1× are the defaults. With Thousand-Mile Stride unlocked, close the menu and hold Shift while moving for about two seconds.
+On the title screen, open Settings and look for the Mods Menu tab with two gears. Load a save, press **F9** and open **Sprint Effects and Speed Control**. With **Enable mod** on, choose **Style → Frost** and **Trail timing → Sprint start**. Close the menu and hold **Shift** while moving. You should see an icy trail as soon as you sprint, even without Thousand-Mile Stride.
 
 **Updating**  Close the game before updating. Replace only this mod’s files and keep your settings.
 
-在标题界面打开「设置」，最后一页应有双齿轮图标的 Mods Menu。读档后按 **F9**，进入「疾跑特效与速度调节」。确认「启用 MOD」已开启。首次默认血焰、1 倍。学会「日行千里」后，关掉菜单，移动中按住 Shift 约两秒即可看到火焰。
+在标题界面打开「设置」，找到带双齿轮图标的 Mods Menu。读档后按 **F9**，进入「疾跑特效与速度调节」。开启「启用 MOD」，把「特效风格」设为「寒冰」，把「特效触发时机」设为「立即起跑」。关掉菜单，移动时按住 **Shift**。即使还没学会「日行千里」，开始疾跑时也应能看到寒冰拖尾。
 
 **更新安装**  更新前退出游戏，只替换本 MOD 的旧文件，保留个人设置。
 
 ## Features and controls · 功能与按键
 
-Press **F9** and select **Sprint Effects and Speed Control**.
+Press **F9** and select **Sprint Effects and Speed Control**. Changes take effect when you close the menu. Stop and start a fresh sprint to check them.
 
-**Style**  Original keeps the game's effects and your speed setting. For a flame trail, choose Bloodflame, Violet Flame or Black Flame. Once you unlock Thousand-Mile Stride, hold Shift while moving for about two seconds. The trail lasts for the full duration of the skill. The mod does not unlock the skill.
+- **Enable mod** is on by default. Turn it off to restore the original effects and speed while keeping your settings.
+- **Style** lets you choose Bloodflame (default), Violet Flame, Black Flame or Frost. **Random trail** picks one per sprint. **Original** keeps the game's effects. **No effects** hides the Thousand-Mile Stride burst and adds no trail. Speed works with every style.
+- **Sprint speed (×)** defaults to 1×. Choose 1× to 5× in steps of 0.1. At 2×, the initial sprint and Thousand-Mile Stride each target twice their own normal speed. Terrain and acceleration affect actual speed. Walking and jogging stay unchanged.
+- **Trail timing** defaults to **Thousand-Mile Stride**. The trail appears when the unlocked skill activates. **Sprint start** shows the trail as soon as you sprint, even without the skill. This only changes the visuals.
+- **Stride delay (s)** requires Thousand-Mile Stride. Choose 0 to 2 seconds in steps of 0.1. The default is 2 seconds. Set it to 0 for the earliest possible boost.
+- **Speed boost outside combat only** is off by default. Turn it on to use the original speed and delay in combat. Your settings return two seconds after combat. An active Stride may keep its current speed until you stop.
+- **Auto sprint** is off by default. Outside combat, hold the sprint key (default **Shift**) while moving for two seconds, then release it and keep steering. Stop, dodge or enter combat to cancel.
 
-**Sprint speed (×)**  Set one multiplier from 1× to 5× in steps of 0.1. The same setting applies to your initial sprint and to the faster stage after the skill triggers. Each stage uses its own original speed as the baseline. Walking and jogging stay unchanged. Acceleration and terrain affect how quickly you reach full speed.
+按 **F9**，选择**「疾跑特效与速度调节」**。关闭菜单后设置生效，停下再重新疾跑即可验证。
 
-**Enable mod**  Turn it off to restore the original visuals and speed. After changing settings, release Shift and start sprinting again.
-
-At 2×, each sprint stage targets twice its own normal speed.
-
-按 **F9**，选择**「疾跑特效与速度调节」**。
-
-**特效风格**　「原版」保留游戏自带特效，疾跑倍率照常生效。想要火焰拖尾可选血焰、紫焰或黑焰。学会「日行千里」后，移动时按住 Shift 约两秒，技能生效期间会持续显示火焰拖尾。MOD 不会替你解锁技能。
-
-**疾跑倍率**　从 1 到 5 倍，每次可调 0.1 倍。起步疾跑和触发「日行千里」后的加速疾跑共用一个倍率，分别以各自的原版速度为基准。走路和普通奔跑保持原速。角色需要时间加速，地形也会影响实际速度。
-
-**启用 MOD**　关闭后恢复原版特效和速度。修改设置后，松开 Shift 再重新疾跑。
-
-例如 2 倍时，起步和加速阶段分别以各自原速的两倍为目标。
+- **启用 MOD**　默认开启。关闭后恢复原版特效和速度，保留个人设置。
+- **特效风格**　可选血焰（默认）、紫焰、黑焰或寒冰。「随机拖尾」每次疾跑随机选一种。「原版」保留游戏特效。「无特效」隐藏「日行千里」的爆发特效，也不加拖尾。所有风格都能调速。
+- **疾跑倍率**　默认 1 倍，可调至 5 倍，每次调 0.1 倍。设为 2 倍时，起步疾跑和「日行千里」加速阶段分别以各自原速的两倍为目标。地形和加速过程会影响实际速度。走路和普通奔跑保持原速。
+- **特效触发时机**　默认选「日行千里触发后」，学会并触发技能时才出现拖尾。选「立即起跑」后，一开始疾跑就有拖尾，无需学习技能。这个选项只影响画面。
+- **日行千里触发时间（秒）**　需先学会「日行千里」。可设为 0～2 秒，每次调 0.1 秒。默认 2 秒，设为 0 秒会尽早触发加速。
+- **仅非战斗时加速**　默认关闭。开启后，战斗中使用原版倍率和触发时间，脱战两秒后恢复设置。已经触发的「日行千里」可能保持当前速度，直到停跑。
+- **自动疾跑**　默认关闭。非战斗时，移动中按住疾跑键（默认 **Shift**）两秒即可松键，仍需控制方向。停步、闪避或进入战斗会取消自动疾跑。
 
 ## FAQ · 常见问题
 
@@ -102,13 +110,13 @@ At 2×, each sprint stage targets twice its own normal speed.
 
 **Menu works but the mod is missing?** Check for a second nested ProjectPBZ folder. Look for `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZSprintFX/main.js`. If disabled under Load at next start, enable it and restart. If marked Failed, open Support.
 
-No flames? Unlock Thousand-Mile Stride and choose a flame instead of Original. Release Shift and start sprinting again. For speed alone, use Original. For effects alone, leave speed at 1×.
+**No trail?** Try Frost with Sprint start, close the menu and start a new sprint. The default timing requires Thousand-Mile Stride. For speed alone, choose Original. For visuals alone, leave speed at 1× and the delay at 2 seconds.
 
 **设置里没有 Mods Menu？** 检查游戏文件夹里有没有 `platform/steam/hid.dll` 和 `ProjectPBZ/Content/JavaScript/PBZModsMenu/bootstrap.js`。若同名文件已被占用，查看[前置排查说明](https://www.nexusmods.com/phantombladezero/mods/149)。
 
 **能打开菜单，却找不到本体？** 检查有没有多套一层 ProjectPBZ。脚本应在 `ProjectPBZ/Content/JavaScript/PBZModsMenu/Mods/PBZSprintFX/main.js`。在 Load at next start 里启用被停用的项目并重启。显示 Failed 时查看 Support。
 
-没有火焰？先学会「日行千里」，把「原版」换成一种火焰，松开 Shift 后重新疾跑。只想调速就选「原版」，只想看特效就保留 1 倍。
+**看不到拖尾？** 试试「寒冰」和「立即起跑」，关掉菜单后重新疾跑。默认触发时机需要学会「日行千里」。只想调速就选「原版」。只想看特效就保留 1 倍和 2 秒触发时间。
 
 ## Uninstall · 卸载
 
